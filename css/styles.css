@@ -214,6 +214,14 @@ a:hover {
     color: rgba(16, 15, 15, 0.8);
 }
 
+.book-translator {
+    margin-top: -0.8rem;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: rgba(16, 15, 15, 0.8);
+}
+
 .book-summary {
     line-height: 1.5;
     max-width: 90%;
