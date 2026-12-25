@@ -25,7 +25,6 @@ function generateNavigation() {
             </div>
         </div>
     `;
-    
     return navHTML;
 }
 
