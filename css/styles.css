@@ -228,6 +228,32 @@ a:hover {
     font-size: 1rem;
 }
 
+.aphorism-container {
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+.aphorism-container::after {
+    content: "***";
+    display: block;
+    text-align: center;
+    margin-top: 3rem;
+    letter-spacing: 0.3rem;
+    color: rgba(16, 15, 15, 0.4);
+}
+
+.aphorism-container:last-child::after {
+    content: none;
+}
+
+.aphorism {
+    line-height: 1.5;
+    max-width: 90%;
+    font-size: 1rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
 .book-rating {
     font-size: 0.7rem;
     margin-bottom: 0.8rem;
@@ -840,7 +866,7 @@ code {
     }
 
     .quote img {
-        width: 50vw; 
+        width: 50vw;
     }
 
     p {
@@ -852,7 +878,8 @@ code {
         padding: 1rem;
     }
     
-    .book-summary {
+    .book-summary,
+    .aphorism {
         max-width: 100%;
     }
     
@@ -943,6 +970,7 @@ img {
 }
 
 .cover-image{
-    width: 60vw;
+    width: 55vw;
+    min-width: 350px;
     height: auto;
 }

@@ -19,6 +19,7 @@ function generateNavigation() {
                 <a href="${pathPrefix}about.html">About</a>
                 <a href="${pathPrefix}books.html">Books</a>
                 <a href="${pathPrefix}notes.html">Notes</a>
+                <a href="${pathPrefix}aphorisms.html">Aphorisms</a>
                 <a href="${pathPrefix}blog.html">Blog</a>
                 <a href="${pathPrefix}projects.html">Projects</a>
                 <a href="${pathPrefix}socials.html">Socials</a>
