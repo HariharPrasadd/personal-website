@@ -849,6 +849,8 @@ code {
         background-color: var(--background);
         width: 70%;
         height: 100vh;
+        height: 100dvh;
+        box-sizing: border-box;
         padding: 80px 0;
         margin: 0;
         z-index: 5;
