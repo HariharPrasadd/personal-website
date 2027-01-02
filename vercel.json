@@ -1,0 +1,7 @@
+{
+  "buildCommand": "python3 scripts/build_seo.py",
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ]
+}
